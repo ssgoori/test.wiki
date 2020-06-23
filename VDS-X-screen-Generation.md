@@ -10,6 +10,7 @@
  *
  * Since: 2.2
  */
+
 GdkScreen *
 gdk_screen_get_default (void)
 {
