@@ -1,5 +1,4 @@
-`
-/**
+`/**
  * gdk_screen_get_default:
  *
  * Gets the default screen for the default display. (See
@@ -22,5 +21,4 @@ gdk_screen_get_default (void)
   else
     return NULL;
 }
-
-`
+ `
