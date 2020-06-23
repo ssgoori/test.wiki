@@ -1,4 +1,4 @@
-`
+<pre>
 GdkScreen *
 gdk_screen_get_default (void)
 {
@@ -11,4 +11,4 @@ gdk_screen_get_default (void)
   else
     return NULL;
 }
- `
+ </pre>
